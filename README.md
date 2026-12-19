@@ -25,7 +25,5 @@
 # TOOLS
 <p> <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,idea" /> </p>
 
-<div align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=1Dioo&theme=dark&hide_border=true&background=0d0d0d&ring=00f0ff&fire=ff00cc&currStreakLabel=ffffff" /> </div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:7B00FF,100:050505&height=100&section=footer&animation=twinkling" width="100%"/>
 </div>
